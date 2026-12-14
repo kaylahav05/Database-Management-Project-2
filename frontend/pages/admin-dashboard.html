@@ -1,0 +1,206 @@
+
+<!-- this page is just the initial skeleton. can be changed depending on what does
+ or doesnt need to be shown -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- header -->
+    <header class="dashboard-header">
+
+        <a href="/" class="dashboard-brand">
+            Flooring Management
+        </a>
+
+        <div class="dashboard-header-actions">
+
+            <button class="notification-button" id="notificationButton">
+                Notifications
+                <span id="notificationCount">0</span>
+            </button>
+
+            <span id="adminName">Anna Johnson</span>
+
+            <form action="/api/auth/logout" method="POST">
+                <button type="submit">Log Out</button>
+            </form>
+
+        </div>
+
+    </header>
+
+
+    <!-- main dashboard navigation -->
+    <nav class="dashboard-nav">
+
+        <button class="active" data-section="overview">
+            Overview
+        </button>
+
+        <button data-section="products">
+            Products
+        </button>
+
+        <button data-section="requests">
+            Requests
+        </button>
+
+        <button data-section="negotiations">
+            Negotiations
+        </button>
+
+        <button data-section="orders">
+            Orders
+        </button>
+
+        <button data-section="billing">
+            Billing
+        </button>
+
+        <button data-section="clients">
+            Clients
+        </button>
+
+    </nav>
+
+
+    <div class="dashboard-layout">
+
+        <!-- SQL query sidebar -->
+        <aside class="dashboard-sidebar">
+
+            <h3>Business Analytics</h3>
+
+            <nav class="sidebar-nav">
+
+                <button data-query="1">
+                    1. Best Customers
+                </button>
+
+                <button data-query="2">
+                    2. Window Shoppers
+                </button>
+
+                <button data-query="3">
+                    3. Monthly Flooring Sales
+                </button>
+
+                <button data-query="4">
+                    4. Inactive Clients
+                </button>
+
+                <button data-query="5">
+                    5. Largest Flooring Project
+                </button>
+
+                <button data-query="6">
+                    6. Popular Flooring Materials
+                </button>
+
+                <button data-query="7">
+                    7. Material Cost Analysis
+                </button>
+
+                <button data-query="8">
+                    8. Overdue Bills
+                </button>
+
+                <button data-query="9">
+                    9. Problem Customers
+                </button>
+
+                <button data-query="10">
+                    10. Excellent Customers
+                </button>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- main content area -->
+        <main class="dashboard-content" id="dashboardContent">
+
+            <h1>Business Overview</h1>
+
+            <p class="dashboard-subtitle">
+                Welcome back, Anna!
+            </p>
+
+
+            <!-- Summary Cards -->
+            <div class="dashboard-stats">
+
+                <div class="stat-card">
+                    <h3>New Requests</h3>
+                    <span id="newRequests">—</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Negotiations</h3>
+                    <span id="activeNegotiations">—</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Orders</h3>
+                    <span id="activeOrders">—</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Unpaid Bills</h3>
+                    <span id="unpaidBills">—</span>
+                </div>
+
+            </div>
+
+
+            <!-- action items -->
+            <section class="dashboard-panel">
+
+                <h2>Requires Your Attention</h2>
+
+                <div class="action-item">
+                    <span>New Project Requests</span>
+                    <button data-section="requests">View &rsaquo;</button>
+                </div>
+                <div class="action-item">
+                    <span>Pending Counterproposals</span>
+                    <button data-section="negotiations">View &rsaquo;</button>
+                </div>
+                <div class="action-item">
+                    <span>Projects Ready for Billing</span>
+                    <button data-section="billing">View &rsaquo;</button>
+                </div>
+                <div class="action-item">
+                    <span>Unresolved Bill Disputes</span>
+                    <button data-section="billing">View &rsaquo;</button>
+                </div>
+
+            </section>
+
+
+            <!-- Upcoming Installations -->
+            <section class="dashboard-panel">
+
+                <h2>Upcoming Installations</h2>
+
+                <div id="upcomingInstallations" class="empty-state">
+                    <p>No scheduled installations to display.</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
