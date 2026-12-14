@@ -2,9 +2,11 @@
   "name": "database-management-project-2",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "backend/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test:db": "node backend/test-db.js"
   },
   "repository": {
     "type": "git",
