@@ -3,10 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flooring Management System</title>
+    <title>Flooring Management</title>
+    <link rel="stylesheet" href="/styles/style.css">
 </head>
-<body>
-    <h1>Anna Johnson's Flooring</h1>
-    <p>Welcome to our flooring sales and installation website.</p>
+
+<body class="catalog-page">
+
+    <!-- header -->
+    <header id="navbar" class="site-header"></header>
+
+    <section class="catalog-intro">
+        <h1>Our Catalogue</h1>
+        <p>Find the perfect flooring for your next project.</p>
+    </section>
+
+    <!-- product catalog -->
+    <main class="catalog-container">
+
+        <div class="catalog-toolbar">
+
+            <h2>Flooring Products</h2>
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Hardwood">Hardwood</option>
+                <option value="Engineered Wood">Engineered Wood</option>
+                <option value="Laminate">Laminate</option>
+                <option value="Vinyl Plank">Vinyl Plank</option>
+                <option value="Ceramic Tile">Ceramic Tile</option>
+                <option value="Porcelain Tile">Porcelain Tile</option>
+                <option value="Carpet">Carpet</option>
+                <option value="Other">Other</option>
+            </select>
+
+        </div>
+
+        <!-- flooring products will be inserted here -->
+        <div id="productGrid" class="product-grid">
+            
+        </div>
+
+        <p id="catalogMessage"></p>
+
+    </main>
+    <script src="/js/navbar.js"></script>
+    <script src="/js/index.js"></script>
+
 </body>
 </html>

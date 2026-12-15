@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Flooring Management</title>
+    <link rel="stylesheet" href="/styles/style.css">
+</head>
+
+<body class="catalog-page">
+
+    <!-- header -->
+   <header id="navbar" class="site-header"></header>
+
+    <!-- product Details -->
+    <main class="product-details-container">
+
+        <a href="/" class="back-link">
+            &larr; Back to Catalog
+        </a>
+
+        <p id="productMessage"></p>
+
+        <div id="productDetails" class="product-details" hidden>
+
+            <!-- product pic -->
+            <div class="product-details-image-container">
+
+                <img id="productImage"
+                     class="product-details-image"
+                     alt="Flooring product"
+                     hidden>
+
+                <div id="imagePlaceholder"
+                     class="product-placeholder"
+                     hidden>
+                    No image available
+                </div>
+
+            </div>
+
+            <!-- product info -->
+            <div class="product-details-info">
+
+                <span id="productCategory"
+                      class="product-category"></span>
+
+                <h1 id="productName"></h1>
+
+                <p id="productBrand"
+                   class="product-brand"></p>
+
+                <p id="productPrice"
+                   class="product-details-price"></p>
+
+                <p id="productDescription"
+                   class="product-description"></p>
+
+                <!-- specifications -->
+                <section class="product-specifications">
+
+                    <h2>Product Specifications</h2>
+
+                    <table>
+                        <tbody id="specificationTable">
+                        </tbody>
+                    </table>
+
+                </section>
+
+                <button id="requestButton"
+                        class="request-button">
+                    Request Installation Quote
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="/js/navbar.js"></script>
+    <script src="/js/product.js"></script>
+
+</body>
+</html>

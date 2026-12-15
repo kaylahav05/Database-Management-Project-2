@@ -4,6 +4,7 @@ const express = require("express");
 const session = require("express-session");
 const path = require("path");
 const authRoutes = require("./routes/auth");
+const productRoutes = require("./routes/products");
 
 
 const app = express();
@@ -35,6 +36,7 @@ app.get("/", (req, res) => {
 
 //routes
 app.use("/api/auth", authRoutes);
+app.use("/api/products", productRoutes);
 
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);

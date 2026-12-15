@@ -27,3 +27,26 @@ CREATE TABLE IF NOT EXISTS admin (
     email VARCHAR(255) NOT NULL UNIQUE,
     password_hash VARCHAR(255) NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS flooring_products (
+    product_id INT AUTO_INCREMENT PRIMARY KEY,
+    product_name VARCHAR(150) NOT NULL,
+    category VARCHAR(50) NOT NULL,
+    brand VARCHAR(100) NOT NULL,
+    material VARCHAR(100) NOT NULL,
+    color VARCHAR(50) NOT NULL,
+    unit_price DECIMAL(10,2) NOT NULL,
+    pricing_unit ENUM('sqft', 'box', 'piece') NOT NULL,
+    length_inches DECIMAL(8,2),
+    width_inches DECIMAL(8,2),
+    coverage_sqft DECIMAL(10,2),
+    description TEXT,
+    image_path VARCHAR(255),
+    is_active BOOLEAN NOT NULL DEFAULT TRUE,
+
+    CHECK (unit_price > 0),
+    CHECK (length_inches > 0),
+    CHECK (width_inches > 0),
+    CHECK (coverage_sqft > 0),
+    CHECK (pricing_unit <> 'box' OR coverage_sqft IS NOT NULL)
+);
