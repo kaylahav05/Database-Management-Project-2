@@ -38,7 +38,7 @@ PORT=3000
 Clone the repository:
 
 ```bash
-git clone https://github.com/kaylahav05Database-Management-Project-2.git
+git clone https://github.com/kaylahav05/Database-Management-Project-2.git
 cd Database-Management-Project-2
 ```
 
